@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Get The Complete 40 Hadith</title>
+  <meta name="description" content="The 40 Hadith of Imam an-Nawawi in Arabic and English. Free, with no ads.">
+  <!-- The preview card shown when the link is shared in WhatsApp, Messages and so on. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="The Complete 40 Hadith">
+  <meta property="og:description" content="The 40 Hadith of Imam an-Nawawi in Arabic and English. Free, with no ads.">
+  <meta property="og:url" content="https://tmmqi.github.io/the-complete-40-hadith/get/">
+  <meta property="og:image" content="https://tmmqi.github.io/the-complete-40-hadith/icon.png">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="../icon.png">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <a class="app" href="../"><img src="../icon.png" alt=""><span>The Complete 40 Hadith</span></a>
+    </header>
+
+    <h1>Get the app</h1>
+    <p>The 40 Hadith of Imam an-Nawawi in Arabic and English. Free, with no ads.</p>
+
+    <ul class="links">
+      <li><a id="ios" href="https://apps.apple.com/app/id6829190009">iPhone and iPad: App Store</a></li>
+      <li><a id="android" href="https://play.google.com/store/apps/details?id=com.hadith.taha.thecompletefortyhadithbyimamannawawi">Android: Google Play</a></li>
+    </ul>
+
+    <footer>© 2026 TMMI Ltd</footer>
+  </main>
+
+  <!-- The app shares this page's address. Phones and tablets go straight to their
+       own store and only see that store's link; computers see both. -->
+  <script>
+    (function () {
+      var ua = navigator.userAgent;
+      // iPads ask for the desktop site, so they look like a Mac with a touchscreen.
+      var isIOS = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+      var isAndroid = /Android/.test(ua);
+      if (!isIOS && !isAndroid) return;
+      var link = document.getElementById(isIOS ? 'ios' : 'android');
+      document.getElementById(isIOS ? 'android' : 'ios').parentNode.hidden = true;
+      location.replace(link.href);
+    })();
+  </script>
+</body>
+</html>
